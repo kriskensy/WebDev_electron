@@ -1,0 +1,10 @@
+{
+  "name": "electron",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "kris.kensy <kriskensy@proton.me>",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "5.0.6"
+  }
+}
